@@ -9,3 +9,5 @@ Here is my documentation.
 ![image](LINK to image you're referring to)
 
 Note: Commit the image  refers
+
+![Image of several bracelets](https://github.com/frjones/frjones-Take-3/blob/main/il_1140xN.3331163583_9b6a.webp)
